@@ -46,7 +46,7 @@
             "open_issues": 368,
             "owner": "diem",
             "repo": "diem",
-            "stars": 16655,
+            "stars": 16654,
             "topics": [
               "blockchain"
             ]
@@ -65,8 +65,8 @@
             "id": 426075845,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T19:26:36Z",
-            "open_issues": 855,
+            "last_commit": "2026-12-01T02:59:00Z",
+            "open_issues": 857,
             "owner": "MystenLabs",
             "repo": "sui",
             "stars": 7780,
@@ -91,11 +91,11 @@
             "id": 462597790,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T18:10:25Z",
+            "last_commit": "2026-12-01T02:57:15Z",
             "open_issues": 608,
             "owner": "aptos-labs",
             "repo": "aptos-core",
-            "stars": 6440,
+            "stars": 6439,
             "topics": [
               "aptos",
               "blockchain",
@@ -307,8 +307,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -638,7 +638,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -661,7 +661,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -684,7 +684,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -707,7 +707,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -726,8 +726,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -896,8 +896,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -1187,7 +1187,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -1210,7 +1210,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -1352,7 +1352,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -1424,7 +1424,7 @@
                 "open_issues": 368,
                 "owner": "diem",
                 "repo": "diem",
-                "stars": 16655,
+                "stars": 16654,
                 "topics": [
                   "blockchain"
                 ]
@@ -1443,8 +1443,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -1469,11 +1469,11 @@
                 "id": 462597790,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T18:10:25Z",
+                "last_commit": "2026-12-01T02:57:15Z",
                 "open_issues": 608,
                 "owner": "aptos-labs",
                 "repo": "aptos-core",
-                "stars": 6440,
+                "stars": 6439,
                 "topics": [
                   "aptos",
                   "blockchain",
@@ -2093,8 +2093,8 @@
             "id": 426075845,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T19:26:36Z",
-            "open_issues": 855,
+            "last_commit": "2026-12-01T02:59:00Z",
+            "open_issues": 857,
             "owner": "MystenLabs",
             "repo": "sui",
             "stars": 7780,
@@ -2205,8 +2205,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -2319,8 +2319,8 @@
                 "id": 426075845,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:26:36Z",
-                "open_issues": 855,
+                "last_commit": "2026-12-01T02:59:00Z",
+                "open_issues": 857,
                 "owner": "MystenLabs",
                 "repo": "sui",
                 "stars": 7780,
@@ -2538,7 +2538,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:55:22.371Z",
+    "last_updated": "2026-12-01T03:12:20.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "Code and content from the Move community.",
